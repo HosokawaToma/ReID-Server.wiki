@@ -1,1 +1,4 @@
-Welcome to the ReID-Server wiki!
+# 全体
+
+- システムの仕様
+
